@@ -54,6 +54,13 @@
 <div style="display: flex; justify-content: center;">
 <img src="https://img.shields.io/badge/-Charles-000000?style=flat-square&logo=charles" />
 <img src="https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/-AutoHotkey-334455?style=flat-square&logo=autohotkey" />
+</div>
+
+## CI/CD
+
+<div style="display: flex; justify-content: center;">
+<img src="https://img.shields.io/badge/-GitHubActions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 </div>
 
 ### Others
@@ -63,6 +70,7 @@
 <img src="https://img.shields.io/badge/-KOA-33333D?style=flat-square&logo=koa&logoColor=white" />
 <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white" />
 <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
 <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
 <img src="https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white" />
@@ -105,7 +113,7 @@ I'm a maimai player currently:
 
 my b50:
 
-![Hans MaiMai B50](./b50-261118.JPG)
+![Hans MaiMai B50](./b50-261223.JPG)
 
 ## References
 
